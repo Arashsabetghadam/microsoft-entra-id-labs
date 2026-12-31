@@ -6,7 +6,7 @@ Use security groups to organise access by department instead of assigning access
 ## What I did
 - Created security group SG-HR and added the HR test user
 - Created security group SG-Finance and added the Finance test user
-- added myself as group owner to test delegated group management (an owner is optional and can be, for example, the department manager)
+- Added myself as group owner to test delegated group management (an owner is optional and can be, for example, the department manager)
 
 ## Result
 Department access can now be granted to SG-HR and SG-Finance as groups.
