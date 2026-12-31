@@ -7,6 +7,8 @@ Give an external partner access as a B2B guest without creating a local account 
 - Invited an external user (Guest Partner) with a B2B invitation
 - Reviewed the external collaboration settings that control who can invite guests
 - Checked the guest account in the users list (User type: Guest)
+- Hardened the external collaboration settings; guest access restricted to their own directory objects ( most restrictive )
+- Limited guest invitations to users with specific admin roles only
 
 ## Result
 The guest can sign in with their own identity and be granted access like any other user, while their account stays managed by their home organisation.
