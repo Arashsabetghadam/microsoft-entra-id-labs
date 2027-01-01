@@ -1,0 +1,3 @@
+﻿Name [displayName] Required,User name [userPrincipalName] Required,Initial password [passwordProfile] Required,Account enabled (true/false) [accountEnabled],First name [givenName],Last name [surname],Job title [jobTitle],Department [department],Usage location [usageLocation],Street address [streetAddress],State or province [state],Country or region [country],Office [officeLocation],City [city],ZIP or postal code [postalCode],Business phone [businessPhones],Mobile phone [mobilePhone]
+Reza.Moradi,Reza.Moradi@contoso.example,Secure pass,TRUE,Reza,Moradi,,Sales,,,,,,,,,
+Lisa.Jansen,Lisa.Jansen@contoso.example,Secure pass,TRUE,Lisa,Jansen,,IT,,,,,,,,,
